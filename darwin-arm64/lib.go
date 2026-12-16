@@ -1,4 +1,4 @@
-// Package darwin_arm64 holds the prebuilt face-core v0.3.0 static library for darwin-arm64.
+// Package darwin_arm64 holds the prebuilt face-core v0.3.1 static library for darwin-arm64.
 // It is linked through github.com/hasandotprayoga/face-core-go/facecore; do not import it directly.
 package darwin_arm64
 
