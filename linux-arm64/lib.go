@@ -1,4 +1,4 @@
-// Package linux_arm64 holds the prebuilt face-core v0.3.1 static library for linux-arm64.
+// Package linux_arm64 holds the prebuilt face-core v0.3.2 static library for linux-arm64.
 // It is linked through github.com/hasandotprayoga/face-core-go/facecore; do not import it directly.
 package linux_arm64
 
