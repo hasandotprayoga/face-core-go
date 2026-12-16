@@ -1,4 +1,4 @@
-// Package linux_amd64_musl holds the prebuilt face-core v0.3.4 static library for linux-amd64-musl.
+// Package linux_amd64_musl holds the prebuilt face-core v0.3.5 static library for linux-amd64-musl.
 // It is linked through github.com/hasandotprayoga/face-core-go/facecore; do not import it directly.
 package linux_amd64_musl
 
